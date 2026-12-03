@@ -1,0 +1,2025 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DOVELLE | Order. Pay. We Deliver — Aba, Abia State</title>
+  <meta name="description" content="Order rich, affordable fast food online in Aba, Abia State. Pay before delivery. Fast doorstep delivery across Aba zones." />
+  <meta name="google-site-verification" content="PSKhyVjznBjoW_nO6eBONzamHvkwPOTqQr7S0Oe-jZI" />
+  <link rel="icon" type="image/jpeg" href="icon.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --orange: #ff5e00;
+      --orange-dark: #d94e00;
+      --orange-glow: rgba(255, 94, 0, 0.28);
+      --orange-light: #fff4ed;
+      --black: #0f0f0f;
+      --dark-surface: #18181b;
+      --dark-card: #202024;
+      --white: #ffffff;
+      --gray-bg: #f8f9fa;
+      --gray-border: #e5e7eb;
+      --text-muted: #52525b;
+      --green: #16a34a;
+      --shadow-sm: 0 4px 14px rgba(0, 0, 0, 0.05);
+      --shadow-md: 0 12px 32px rgba(0, 0, 0, 0.09);
+      --shadow-lg: 0 24px 50px rgba(0, 0, 0, 0.35);
+      --radius: 16px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--white);
+      color: var(--black);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    h1, h2, .syne {
+      font-family: 'Syne', 'Plus Jakarta Sans', sans-serif;
+    }
+
+    /* TOP TRUST BAR */
+    .top-bar {
+      background-color: var(--black);
+      color: var(--white);
+      text-align: center;
+      padding: 10px 16px;
+      font-size: 0.83rem;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+      border-bottom: 2px solid var(--orange);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .top-bar span.highlight {
+      color: var(--orange);
+      font-weight: 800;
+    }
+
+    .live-status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.1);
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 700;
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #22c55e;
+      box-shadow: 0 0 8px #22c55e;
+      animation: pulse 1.8s infinite;
+    }
+
+    .status-dot.closed {
+      background: #f59e0b;
+      box-shadow: 0 0 8px #f59e0b;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.5; transform: scale(1.2); }
+    }
+
+    /* HEADER & NAVBAR */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 900;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+      padding: 12px 5%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--black);
+    }
+
+    .brand img {
+      width: 48px;
+      height: 48px;
+      object-fit: cover;
+      border-radius: 12px;
+      border: 2px solid var(--orange);
+      background: var(--white);
+    }
+
+    .brand-text h1 {
+      font-size: 1.5rem;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+      color: var(--black);
+      line-height: 1.05;
+    }
+
+    .brand-text p {
+      font-size: 0.74rem;
+      font-weight: 800;
+      color: var(--orange);
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--black);
+      font-weight: 700;
+      font-size: 0.92rem;
+      position: relative;
+      transition: color 0.2s;
+    }
+
+    nav a::after {
+      content: '';
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 0;
+      height: 2.5px;
+      background: var(--orange);
+      transition: width 0.25s ease;
+    }
+
+    nav a:hover {
+      color: var(--orange);
+    }
+
+    nav a:hover::after {
+      width: 100%;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .btn {
+      cursor: pointer;
+      border: none;
+      border-radius: 12px;
+      font-weight: 700;
+      padding: 11px 18px;
+      font-size: 0.9rem;
+      transition: all 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      text-decoration: none;
+    }
+
+    .btn-orange {
+      background: linear-gradient(135deg, var(--orange), var(--orange-dark));
+      color: var(--white);
+      box-shadow: 0 8px 20px var(--orange-glow);
+    }
+
+    .btn-orange:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 24px rgba(255, 94, 0, 0.38);
+    }
+
+    .btn-black {
+      background: var(--black);
+      color: var(--white);
+    }
+
+    .btn-black:hover {
+      background: #27272a;
+      transform: translateY(-1px);
+    }
+
+    .btn-outline {
+      background: var(--white);
+      color: var(--black);
+      border: 2px solid var(--black);
+    }
+
+    .btn-outline:hover {
+      background: var(--black);
+      color: var(--white);
+    }
+
+    .btn-glass {
+      background: rgba(255, 255, 255, 0.12);
+      color: var(--white);
+      border: 1.5px solid rgba(255, 255, 255, 0.35);
+      backdrop-filter: blur(6px);
+    }
+
+    .btn-glass:hover {
+      background: var(--white);
+      color: var(--black);
+      border-color: var(--white);
+    }
+
+    .cart-badge {
+      background: var(--white);
+      color: var(--orange);
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+    }
+
+    .mobile-menu-btn {
+      display: none;
+      background: var(--gray-bg);
+      border: 1.5px solid var(--gray-border);
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      font-size: 1.25rem;
+      cursor: pointer;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .mobile-nav-drawer {
+      display: none;
+      background: var(--white);
+      border-bottom: 2px solid var(--orange);
+      padding: 16px 5%;
+      flex-direction: column;
+      gap: 12px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .mobile-nav-drawer.open {
+      display: flex;
+    }
+
+    .mobile-nav-drawer a {
+      text-decoration: none;
+      color: var(--black);
+      font-weight: 700;
+      padding: 8px 0;
+      border-bottom: 1px solid var(--gray-border);
+    }
+
+    /* HERO SECTION */
+    .hero {
+      background: radial-gradient(circle at top right, #3a1906 0%, #161618 52%, #0a0a0a 100%);
+      color: var(--white);
+      padding: 68px 5%;
+      border-bottom: 5px solid var(--orange);
+      position: relative;
+    }
+
+    .hero-container {
+      max-width: 1180px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 94, 0, 0.16);
+      border: 1px solid rgba(255, 94, 0, 0.5);
+      color: #ff853d;
+      font-weight: 800;
+      padding: 6px 15px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      margin-bottom: 16px;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+    }
+
+    .hero h2 {
+      font-size: 2.9rem;
+      font-weight: 800;
+      line-height: 1.12;
+      margin-bottom: 10px;
+    }
+
+    .hero h2 span {
+      color: var(--orange);
+    }
+
+    .hero-slogan {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--orange);
+      margin-bottom: 20px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    .hero-description {
+      background: rgba(255, 255, 255, 0.06);
+      border-left: 4px solid var(--orange);
+      padding: 18px 22px;
+      border-radius: 0 14px 14px 0;
+      font-size: 0.98rem;
+      color: #e4e4e7;
+      margin-bottom: 26px;
+      line-height: 1.75;
+    }
+
+    .hero-cta-group {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .hero-card {
+      background: var(--white);
+      color: var(--black);
+      border-radius: 20px;
+      padding: 30px 26px;
+      text-align: center;
+      box-shadow: var(--shadow-lg);
+      border-top: 6px solid var(--orange);
+      position: relative;
+    }
+
+    .hero-card img {
+      width: 104px;
+      height: 104px;
+      object-fit: cover;
+      border-radius: 20px;
+      margin-bottom: 14px;
+      border: 3px solid var(--orange-light);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .hero-card h3 {
+      font-size: 1.4rem;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+
+    .hero-card p {
+      color: var(--text-muted);
+      font-size: 0.92rem;
+      margin-bottom: 18px;
+    }
+
+    .trust-pills {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      text-align: left;
+      font-size: 0.83rem;
+      font-weight: 700;
+    }
+
+    .trust-pill {
+      background: var(--orange-light);
+      color: var(--black);
+      padding: 9px 11px;
+      border-radius: 10px;
+      border-left: 3px solid var(--orange);
+    }
+
+    /* HOW IT WORKS BAR */
+    .steps-bar {
+      background: var(--white);
+      padding: 36px 5%;
+      border-bottom: 1px solid var(--gray-border);
+    }
+
+    .steps-grid {
+      max-width: 1150px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+
+    .step-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      padding: 16px;
+      border-radius: 14px;
+      background: var(--gray-bg);
+      border: 1px solid var(--gray-border);
+    }
+
+    .step-num {
+      background: var(--orange);
+      color: var(--white);
+      font-weight: 800;
+      min-width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1rem;
+    }
+
+    .step-item h4 {
+      font-size: 1rem;
+      font-weight: 800;
+      margin-bottom: 2px;
+    }
+
+    .step-item p {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    /* DELIVERY WINDOWS */
+    .windows-section {
+      padding: 56px 5%;
+      background: var(--orange-light);
+      border-bottom: 2px solid #ffd8c2;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 32px;
+    }
+
+    .section-header h2 {
+      font-size: 2.1rem;
+      font-weight: 800;
+      color: var(--black);
+      margin-bottom: 8px;
+    }
+
+    .section-header h2 span {
+      color: var(--orange);
+    }
+
+    .section-header p {
+      color: var(--text-muted);
+      font-weight: 600;
+      font-size: 0.96rem;
+    }
+
+    .windows-grid {
+      max-width: 1050px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+    }
+
+    .window-box {
+      background: var(--black);
+      color: var(--white);
+      border-radius: var(--radius);
+      padding: 28px;
+      border: 2.5px solid var(--orange);
+      box-shadow: var(--shadow-md);
+      transition: transform 0.2s ease;
+    }
+
+    .window-box:hover {
+      transform: translateY(-3px);
+    }
+
+    .window-box .tag {
+      display: inline-block;
+      background: var(--orange);
+      color: var(--white);
+      font-weight: 800;
+      font-size: 0.8rem;
+      padding: 5px 14px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .window-box h3 {
+      font-size: 1.45rem;
+      font-weight: 800;
+      margin-bottom: 14px;
+      color: var(--white);
+    }
+
+    .window-box p {
+      font-size: 1.02rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+      line-height: 1.6;
+      color: #f4f4f5;
+    }
+
+    .window-box p span {
+      color: var(--orange);
+      font-weight: 800;
+    }
+
+    /* MENU SECTION */
+    .menu-section {
+      padding: 68px 5%;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .category-filters {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 32px;
+    }
+
+    .filter-btn {
+      padding: 9px 18px;
+      border-radius: 999px;
+      border: 1.5px solid var(--gray-border);
+      background: var(--white);
+      color: var(--black);
+      font-weight: 700;
+      font-size: 0.88rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--orange);
+      color: var(--orange);
+    }
+
+    .filter-btn.active {
+      background: var(--black);
+      color: var(--white);
+      border-color: var(--black);
+    }
+
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(265px, 1fr));
+      gap: 26px;
+    }
+
+    .food-card {
+      background: var(--white);
+      border: 1px solid var(--gray-border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+
+    .food-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--orange);
+      box-shadow: var(--shadow-md);
+    }
+
+    .food-img-wrap {
+      width: 100%;
+      height: 215px;
+      background: #1f1f23;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .food-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.35s ease;
+    }
+
+    .food-card:hover .food-img-wrap img {
+      transform: scale(1.05);
+    }
+
+    .category-pill {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: rgba(15, 15, 15, 0.82);
+      backdrop-filter: blur(4px);
+      color: var(--white);
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .price-tag {
+      position: absolute;
+      bottom: 12px;
+      right: 12px;
+      background: var(--black);
+      color: var(--white);
+      font-weight: 800;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.96rem;
+      border: 2px solid var(--orange);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    }
+
+    .food-body {
+      padding: 20px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .food-body h3 {
+      font-size: 1.18rem;
+      font-weight: 800;
+      margin-bottom: 6px;
+      color: var(--black);
+    }
+
+    .food-body p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-bottom: 18px;
+    }
+
+    .food-body .btn {
+      width: 100%;
+    }
+
+    .card-qty-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: var(--orange-light);
+      border: 1.5px solid var(--orange);
+      border-radius: 12px;
+      padding: 6px 12px;
+    }
+
+    .card-qty-bar button {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      border: none;
+      background: var(--orange);
+      color: var(--white);
+      font-weight: 800;
+      font-size: 1.1rem;
+      cursor: pointer;
+    }
+
+    .card-qty-bar span {
+      font-weight: 800;
+      font-size: 0.95rem;
+      color: var(--black);
+    }
+
+    /* DELIVERY ZONES SECTION */
+    .zones-section {
+      background: var(--black);
+      color: var(--white);
+      padding: 68px 5%;
+    }
+
+    .zones-section .section-header h2 {
+      color: var(--white);
+    }
+
+    .zones-section .section-header p {
+      color: #a1a1aa;
+    }
+
+    .zones-grid {
+      max-width: 1150px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .zone-card {
+      background: var(--dark-card);
+      border: 1px solid #2e2e32;
+      border-top: 4px solid var(--orange);
+      border-radius: var(--radius);
+      padding: 24px;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .zone-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--orange);
+    }
+
+    .zone-card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+    }
+
+    .zone-card-header h3 {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--white);
+    }
+
+    .zone-price {
+      background: var(--orange);
+      color: var(--white);
+      font-weight: 800;
+      padding: 4px 13px;
+      border-radius: 999px;
+      font-size: 0.92rem;
+    }
+
+    .zone-card p {
+      color: #d4d4d8;
+      font-size: 0.94rem;
+      line-height: 1.65;
+    }
+
+    /* CONTACT & FOOTER */
+    footer {
+      background: var(--white);
+      color: var(--black);
+      border-top: 4px solid var(--orange);
+      padding: 54px 5% 28px;
+    }
+
+    .footer-grid {
+      max-width: 1150px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 32px;
+      margin-bottom: 32px;
+    }
+
+    .footer-brand img {
+      width: 58px;
+      height: 58px;
+      object-fit: cover;
+      border-radius: 12px;
+      border: 2px solid var(--orange);
+      margin-bottom: 10px;
+    }
+
+    .footer-brand h3 {
+      font-size: 1.4rem;
+      font-weight: 800;
+    }
+
+    .footer-brand p {
+      color: var(--text-muted);
+      font-size: 0.92rem;
+      margin-top: 6px;
+    }
+
+    .footer-contact h4 {
+      font-size: 1.1rem;
+      font-weight: 800;
+      margin-bottom: 14px;
+      color: var(--orange);
+    }
+
+    .contact-item {
+      margin-bottom: 10px;
+      font-size: 0.94rem;
+      font-weight: 600;
+    }
+
+    .contact-item a {
+      color: var(--black);
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    .contact-item a:hover {
+      color: var(--orange);
+    }
+
+    .footer-bottom {
+      text-align: center;
+      border-top: 1px solid var(--gray-border);
+      padding-top: 20px;
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    /* FLOATING MOBILE ORDER BAR */
+    .floating-bag-bar {
+      position: fixed;
+      bottom: 16px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: calc(100% - 32px);
+      max-width: 480px;
+      background: var(--black);
+      color: var(--white);
+      border: 2px solid var(--orange);
+      border-radius: 16px;
+      padding: 12px 18px;
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      z-index: 850;
+      box-shadow: 0 14px 34px rgba(0, 0, 0, 0.4);
+    }
+
+    .floating-bag-bar.visible {
+      display: flex;
+    }
+
+    /* ORDER BAG DRAWER */
+    .drawer-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.68);
+      backdrop-filter: blur(3px);
+      z-index: 1000;
+      display: none;
+      justify-content: flex-end;
+    }
+
+    .drawer-overlay.active {
+      display: flex;
+    }
+
+    .order-bag {
+      width: 100%;
+      max-width: 470px;
+      background: var(--white);
+      height: 100%;
+      overflow-y: auto;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: -10px 0 35px rgba(0, 0, 0, 0.25);
+    }
+
+    .bag-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2px solid var(--black);
+      padding-bottom: 14px;
+      margin-bottom: 18px;
+    }
+
+    .bag-header h3 {
+      font-size: 1.35rem;
+      font-weight: 800;
+    }
+
+    .close-btn {
+      background: var(--black);
+      color: var(--white);
+      border: none;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      font-size: 1rem;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .close-btn:hover {
+      background: var(--orange);
+    }
+
+    .cart-items {
+      margin-bottom: 20px;
+    }
+
+    .cart-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px;
+      border: 1px solid var(--gray-border);
+      border-radius: 12px;
+      margin-bottom: 10px;
+      background: var(--gray-bg);
+    }
+
+    .cart-item-info h4 {
+      font-size: 0.96rem;
+      font-weight: 800;
+    }
+
+    .cart-item-info p {
+      font-size: 0.85rem;
+      color: var(--orange);
+      font-weight: 700;
+    }
+
+    .qty-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .qty-btn {
+      width: 28px;
+      height: 28px;
+      border-radius: 7px;
+      border: 1px solid var(--black);
+      background: var(--white);
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .qty-btn:hover {
+      background: var(--orange);
+      color: var(--white);
+      border-color: var(--orange);
+    }
+
+    /* CHECKOUT FORM */
+    .checkout-form {
+      background: var(--gray-bg);
+      padding: 18px;
+      border-radius: 14px;
+      border: 1px solid var(--gray-border);
+    }
+
+    .checkout-form h4 {
+      font-size: 1.05rem;
+      font-weight: 800;
+      margin-bottom: 14px;
+      color: var(--black);
+      border-left: 4px solid var(--orange);
+      padding-left: 10px;
+    }
+
+    .form-group {
+      margin-bottom: 14px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 700;
+      margin-bottom: 5px;
+      color: var(--black);
+    }
+
+    .form-group input,
+    .form-group select {
+      width: 100%;
+      padding: 11px 12px;
+      border-radius: 10px;
+      border: 1.5px solid #d4d4d8;
+      font-size: 0.94rem;
+      font-weight: 600;
+      background: var(--white);
+    }
+
+    .form-group input:focus,
+    .form-group select:focus {
+      outline: none;
+      border-color: var(--orange);
+    }
+
+    .zone-preview-box {
+      background: var(--orange-light);
+      border: 1.5px solid var(--orange);
+      border-radius: 10px;
+      padding: 12px;
+      margin-bottom: 14px;
+      display: none;
+    }
+
+    .zone-preview-box.visible {
+      display: block;
+    }
+
+    .zone-preview-box .fee-line {
+      font-weight: 800;
+      color: var(--orange-dark);
+      font-size: 0.95rem;
+      margin-bottom: 4px;
+    }
+
+    .zone-preview-box .places-line {
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--black);
+    }
+
+    .totals-box {
+      background: var(--black);
+      color: var(--white);
+      padding: 16px;
+      border-radius: 12px;
+      margin: 16px 0;
+    }
+
+    .total-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.92rem;
+      margin-bottom: 8px;
+      color: #d4d4d8;
+    }
+
+    .total-row.grand {
+      border-top: 1px solid #3f3f46;
+      padding-top: 10px;
+      margin-top: 8px;
+      margin-bottom: 0;
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--orange);
+    }
+
+    .pay-notice {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      text-align: center;
+      margin-bottom: 12px;
+    }
+
+    /* ACCOUNT MODAL */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.78);
+      backdrop-filter: blur(4px);
+      z-index: 1100;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .modal-overlay.active {
+      display: flex;
+    }
+
+    .auth-card {
+      background: var(--white);
+      width: 100%;
+      max-width: 410px;
+      border-radius: 18px;
+      padding: 30px;
+      border-top: 6px solid var(--orange);
+      box-shadow: 0 25px 50px rgba(0, 0, 0, 0.4);
+      position: relative;
+    }
+
+    .auth-header {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .auth-header img {
+      width: 64px;
+      height: 64px;
+      object-fit: cover;
+      border-radius: 14px;
+      margin-bottom: 8px;
+    }
+
+    .auth-header h3 {
+      font-size: 1.45rem;
+      font-weight: 800;
+    }
+
+    .auth-header p {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .auth-tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      background: var(--gray-bg);
+      padding: 4px;
+      border-radius: 10px;
+      margin-bottom: 18px;
+    }
+
+    .auth-tab {
+      padding: 9px;
+      border: none;
+      background: transparent;
+      font-weight: 800;
+      cursor: pointer;
+      border-radius: 8px;
+      font-size: 0.9rem;
+    }
+
+    .auth-tab.active {
+      background: var(--orange);
+      color: var(--white);
+    }
+
+    .auth-msg {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: #dc2626;
+      margin-bottom: 10px;
+      text-align: center;
+      min-height: 20px;
+    }
+
+    /* TOAST NOTIFICATION */
+    .toast {
+      position: fixed;
+      top: 84px;
+      right: 20px;
+      transform: translateX(130%);
+      background: var(--black);
+      color: var(--white);
+      border-left: 5px solid var(--orange);
+      padding: 14px 20px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+      z-index: 1200;
+      transition: transform 0.3s ease;
+    }
+
+    .toast.show {
+      transform: translateX(0);
+    }
+
+    @media (max-width: 900px) {
+      .hero-container {
+        grid-template-columns: 1fr;
+      }
+      .hero h2 {
+        font-size: 2.2rem;
+      }
+      nav {
+        display: none;
+      }
+      .mobile-menu-btn {
+        display: inline-flex;
+      }
+      .hide-mobile {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="top-bar">
+    <div><span class="highlight">DOVELLE ABA</span> • Order. Pay. We Deliver • Serving Aba, Abia State Residents Only</div>
+    <div class="live-status-pill" id="liveWindowStatus">
+      <span class="status-dot" id="statusDot"></span>
+      <span id="statusText">Checking order window...</span>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header>
+    <a href="#" class="brand">
+      <img src="icon.jpg" alt="DOVELLE Logo" onerror="this.style.display='none'" />
+      <div class="brand-text">
+        <h1>DOVELLE</h1>
+        <p>Order. Pay. We Deliver</p>
+      </div>
+    </a>
+
+    <nav>
+      <a href="#menu">Food Menu</a>
+      <a href="#windows">Delivery Windows</a>
+      <a href="#zones">Delivery Zones</a>
+      <a href="#contact">Contact Us</a>
+    </nav>
+
+    <div class="header-actions">
+      <div id="userStatusArea" class="hide-mobile">
+        <button class="btn btn-outline" onclick="openAuthModal('register')">Account</button>
+      </div>
+      <button class="btn btn-orange" onclick="openBag()">
+        🛒 <span class="hide-mobile">Order Bag</span> <span class="cart-badge" id="bagCount">0</span>
+      </button>
+      <button class="mobile-menu-btn" onclick="toggleMobileNav()" aria-label="Menu">☰</button>
+    </div>
+  </header>
+
+  <!-- MOBILE NAVIGATION DRAWER -->
+  <div class="mobile-nav-drawer" id="mobileNav">
+    <a href="#menu" onclick="toggleMobileNav()">🍔 Food Menu</a>
+    <a href="#windows" onclick="toggleMobileNav()">⏰ Delivery Windows</a>
+    <a href="#zones" onclick="toggleMobileNav()">📍 Delivery Zones</a>
+    <a href="#contact" onclick="toggleMobileNav()">📞 Contact Us</a>
+    <div id="mobileUserArea" style="padding-top: 6px;"></div>
+  </div>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="hero-container">
+      <div>
+        <span class="hero-badge">🔥 Trusted & Tested Fast Food • Aba, Abia State</span>
+        <h2>Fresh, Hot Meals Delivered Fast in <span>Aba</span></h2>
+        <div class="hero-slogan">Order. Pay. We Deliver.</div>
+        <div class="hero-description">
+          DOVELLE is a fast and reliable restaurant where customers order meals online and pay before delivery. We proudly serve residents across <strong>Aba, Abia State</strong>—including Omenazu, Umungasi, Umule, Brass, Faulks Road, Osusu, Asa Road, Azikiwe, Ogbor Hill, Umuola, Aba-Owerri Road, MCC, Abayi, Umuimo, Factory Road, Cemetery Road, and Okigwe Road.<br /><br />
+          Enjoy rich, hygienic, and affordable meals neatly packaged and delivered right on time. Taste and see for yourself—<strong>we are expecting your order!</strong>
+        </div>
+        <div class="hero-cta-group">
+          <a href="#menu" class="btn btn-orange" style="padding: 14px 26px; font-size: 1rem;">🍔 Order Food Now</a>
+          <a href="#zones" class="btn btn-glass" style="padding: 14px 22px;">📍 Check Delivery Zones</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <img src="icon.jpg" alt="DOVELLE Icon" onerror="this.style.display='none'" />
+        <h3>DOVELLE Fast Food</h3>
+        <p>Rich, hygienic, affordable meals delivered hot to your doorstep in Aba.</p>
+        <div class="trust-pills">
+          <div class="trust-pill">⚡ Fast Dispatch</div>
+          <div class="trust-pill">🥡 Neat Packaging</div>
+          <div class="trust-pill">💰 Pocket-Friendly</div>
+          <div class="trust-pill">📍 Aba Zones Only</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="steps-bar">
+    <div class="steps-grid">
+      <div class="step-item">
+        <div class="step-num">1</div>
+        <div>
+          <h4>Pick Your Meal</h4>
+          <p>Add rice, shawarma, pies, or drinks to your bag.</p>
+        </div>
+      </div>
+      <div class="step-item">
+        <div class="step-num">2</div>
+        <div>
+          <h4>Select Aba Zone</h4>
+          <p>Choose your street & zone to auto-calculate delivery.</p>
+        </div>
+      </div>
+      <div class="step-item">
+        <div class="step-num">3</div>
+        <div>
+          <h4>Confirm & Pay</h4>
+          <p>Send order on WhatsApp & pay before dispatch.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DELIVERY WINDOWS -->
+  <section class="windows-section" id="windows">
+    <div class="section-header">
+      <h2>DELIVERY <span>WINDOWS</span></h2>
+      <p>Please take note of our strict daily ordering and delivery schedules!</p>
+    </div>
+
+    <div class="windows-grid">
+      <div class="window-box">
+        <span class="tag">Window 1</span>
+        <h3>LUNCH DELIVERY WINDOW</h3>
+        <p>Orders open by <span>9:00 AM</span> and close by <span>11:00 AM</span></p>
+        <p>Delivery starts by <span>12:00 PM</span> and closes by <span>2:00 PM</span></p>
+      </div>
+
+      <div class="window-box">
+        <span class="tag">Window 2</span>
+        <h3>DINNER DELIVERY WINDOW</h3>
+        <p>Orders open by <span>3:30 PM</span> and close by <span>5:00 PM</span></p>
+        <p>Delivery starts by <span>6:00 PM</span> and closes by <span>7:30 PM</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOD MENU SECTION -->
+  <section class="menu-section" id="menu">
+    <div class="section-header">
+      <h2>Our Rich & Affordable <span>Menu</span></h2>
+      <p>Tap "+ Add to Order Bag" on any meal below—no signup barrier required!</p>
+    </div>
+
+    <div class="category-filters" id="categoryFilters">
+      <button class="filter-btn active" onclick="filterMenu('all', this)">All Meals</button>
+      <button class="filter-btn" onclick="filterMenu('rice', this)">🍚 Rice & Chicken</button>
+      <button class="filter-btn" onclick="filterMenu('shawarma', this)">🌯 Shawarma</button>
+      <button class="filter-btn" onclick="filterMenu('snacks', this)">🥧 Pies & Drinks</button>
+    </div>
+
+    <div class="menu-grid" id="menuGrid"></div>
+  </section>
+
+  <!-- DELIVERY ZONES & PRICES SECTION -->
+  <section class="zones-section" id="zones">
+    <div class="section-header">
+      <h2>Delivery <span>Zones & Prices</span></h2>
+      <p>We deliver exclusively to these 4 zones across Aba, Abia State.</p>
+    </div>
+
+    <div class="zones-grid">
+      <div class="zone-card">
+        <div class="zone-card-header">
+          <h3>Zone 1</h3>
+          <span class="zone-price">₦500</span>
+        </div>
+        <p>Omenazu, Umungasi, Umule, Brass, Faulks Road, Osusu</p>
+      </div>
+
+      <div class="zone-card">
+        <div class="zone-card-header">
+          <h3>Zone 2</h3>
+          <span class="zone-price">₦700</span>
+        </div>
+        <p>Aba-Owerri Road, MCC, Abayi, Umuimo, Factory Road</p>
+      </div>
+
+      <div class="zone-card">
+        <div class="zone-card-header">
+          <h3>Zone 3</h3>
+          <span class="zone-price">₦1,000</span>
+        </div>
+        <p>Cemetery Road, Okigwe Road</p>
+      </div>
+
+      <div class="zone-card">
+        <div class="zone-card-header">
+          <h3>Zone 4</h3>
+          <span class="zone-price">₦1,200</span>
+        </div>
+        <p>Asa Road, Azikiwe, Ogbor Hill, Umuola</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER & CONTACT -->
+  <footer id="contact">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="icon.jpg" alt="DOVELLE Logo" onerror="this.style.display='none'" />
+        <h3>DOVELLE</h3>
+        <p style="color: var(--orange); font-weight: 800;">Order. Pay. We Deliver</p>
+        <p>Trusted and tested fast food restaurant serving Aba, Abia State residents with rich, well-packaged meals.</p>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Official Contact & Support</h4>
+        <div class="contact-item">📘 Facebook: <a href="https://facebook.com" target="_blank" rel="noopener">dovelle01</a></div>
+        <div class="contact-item">💬 WhatsApp Order Line: <a href="https://wa.me/2349031385720" target="_blank" rel="noopener">09031385720</a></div>
+        <div class="contact-item">📞 Customer Care Line: <a href="tel:08028477083">08028477083</a></div>
+        <div class="contact-item">✉️ Email: <a href="mailto:dovelle70@gmail.com">dovelle70@gmail.com</a></div>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Quick Delivery Reminder</h4>
+        <div class="contact-item">🕘 <strong>Lunch:</strong> Order 9:00am–11:00am | Delivery 12:00pm–2:00pm</div>
+        <div class="contact-item">🕞 <strong>Dinner:</strong> Order 3:30pm–5:00pm | Delivery 6:00pm–7:30pm</div>
+        <div class="contact-item">💳 <strong>Policy:</strong> Pay before delivery</div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      &copy; 2026 DOVELLE Fast Food Restaurant (Aba, Abia State). All Rights Reserved.
+    </div>
+  </footer>
+
+  <!-- FLOATING CART BAR -->
+  <div class="floating-bag-bar" id="floatingBagBar">
+    <div>
+      <div style="font-size: 0.78rem; color: #a1a1aa; font-weight: 700;" id="floatingCountText">0 Items Selected</div>
+      <div style="font-size: 1.05rem; font-weight: 800; color: var(--orange);" id="floatingTotalText">₦0</div>
+    </div>
+    <button class="btn btn-orange" style="padding: 10px 18px;" onclick="openBag()">View Bag & Checkout →</button>
+  </div>
+
+  <!-- ORDER BAG DRAWER -->
+  <div class="drawer-overlay" id="bagDrawer" onclick="if(event.target === this) closeBag()">
+    <div class="order-bag">
+      <div>
+        <div class="bag-header">
+          <h3>🛒 Your Order Bag</h3>
+          <button class="close-btn" onclick="closeBag()">✕</button>
+        </div>
+
+        <div class="cart-items" id="cartItemsContainer"></div>
+
+        <div class="checkout-form" id="checkoutSection">
+          <h4>Customer & Delivery Details</h4>
+
+          <div class="form-group">
+            <label for="custName">Full Name *</label>
+            <input type="text" id="custName" placeholder="Enter your full name" required />
+          </div>
+
+          <div class="form-group">
+            <label for="custPhone">Phone Number *</label>
+            <input type="tel" id="custPhone" placeholder="e.g. 08012345678" required />
+          </div>
+
+          <div class="form-group">
+            <label for="zoneSelect">Choose Your Delivery Zone *</label>
+            <select id="zoneSelect" onchange="handleZoneChange()">
+              <option value="">-- Select Your Zone in Aba --</option>
+              <option value="zone1">Zone 1 — ₦500 (Omenazu, Umungasi, Umule, Brass, Faulks Road, Osusu)</option>
+              <option value="zone2">Zone 2 — ₦700 (Aba-Owerri Road, MCC, Abayi, Umuimo, Factory Road)</option>
+              <option value="zone3">Zone 3 — ₦1,000 (Cemetery Road, Okigwe Road)</option>
+              <option value="zone4">Zone 4 — ₦1,200 (Asa Road, Azikiwe, Ogbor Hill, Umuola)</option>
+            </select>
+          </div>
+
+          <div class="zone-preview-box" id="zonePreviewBox">
+            <div class="fee-line" id="zoneFeeDisplay">Delivery Price: ₦0</div>
+            <div class="places-line" id="zonePlacesDisplay">Areas covered: </div>
+          </div>
+
+          <div class="form-group" id="areaSelectGroup" style="display: none;">
+            <label for="areaSelect">Select Your Specific Area in Chosen Zone *</label>
+            <select id="areaSelect">
+              <option value="">-- Choose Area --</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="custAddress">Full Street Address / Landmark *</label>
+            <input type="text" id="custAddress" placeholder="e.g. No. 70 Omenazu Street off Brass" required />
+          </div>
+
+          <div class="totals-box">
+            <div class="total-row">
+              <span>Food Subtotal:</span>
+              <span id="foodSubtotal">₦0</span>
+            </div>
+            <div class="total-row">
+              <span>Delivery Fee:</span>
+              <span id="deliveryFeeText">₦0</span>
+            </div>
+            <div class="total-row grand">
+              <span>Total to Pay:</span>
+              <span id="grandTotal">₦0</span>
+            </div>
+          </div>
+
+          <p class="pay-notice">Payment is made before delivery. Clicking below sends your full order directly to DOVELLE WhatsApp (09031385720).</p>
+
+          <button class="btn btn-orange" style="width: 100%; padding: 14px; font-size: 1rem;" onclick="placeOrderOnWhatsApp()">
+            📲 Place Order on WhatsApp
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- OPTIONAL ACCOUNT MODAL -->
+  <div class="modal-overlay" id="authModal" onclick="if(event.target === this) closeAuthModal()">
+    <div class="auth-card">
+      <button class="close-btn" style="position: absolute; top: 14px; right: 14px;" onclick="closeAuthModal()">✕</button>
+      <div class="auth-header">
+        <img src="icon.jpg" alt="DOVELLE Logo" onerror="this.style.display='none'" />
+        <h3>DOVELLE Customer Account</h3>
+        <p>Save your username to personalize your orders.</p>
+      </div>
+
+      <div class="auth-tabs">
+        <button class="auth-tab active" id="tabRegister" onclick="switchAuthTab('register')">Create Account</button>
+        <button class="auth-tab" id="tabLogin" onclick="switchAuthTab('login')">Login</button>
+      </div>
+
+      <div class="auth-msg" id="authMsg"></div>
+
+      <form id="authForm" onsubmit="handleAuthSubmit(event)">
+        <div class="form-group">
+          <label for="authUsername">Username *</label>
+          <input type="text" id="authUsername" placeholder="Choose a username" required />
+        </div>
+
+        <div class="form-group">
+          <label for="authPassword">Password *</label>
+          <input type="password" id="authPassword" placeholder="Enter your password" required />
+        </div>
+
+        <button type="submit" class="btn btn-orange" style="width: 100%; padding: 13px;" id="authSubmitBtn">
+          Create Account
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div class="toast" id="toast"></div>
+
+  <script>
+    // 1. MENU DATA (Corrected spelling while preserving exact image filenames)
+    const menuItems = [
+      {
+        id: 1,
+        name: "Fried Rice & Chicken",
+        category: "rice",
+        price: 3000,
+        image: "fried rice and chiken.jpg",
+        desc: "Rich, savory Nigerian fried rice served with well-seasoned fried chicken."
+      },
+      {
+        id: 2,
+        name: "Jollof Rice & Chicken",
+        category: "rice",
+        price: 3000,
+        image: "jellof rice and chiken.jpg",
+        desc: "Smoky party-style Jollof rice paired with crispy, juicy spiced chicken."
+      },
+      {
+        id: 3,
+        name: "Chicken Shawarma",
+        category: "shawarma",
+        price: 4500,
+        image: "chicken shawarma.jpg",
+        desc: "Loaded creamy chicken shawarma wrapped fresh with crisp veggies and special sauce."
+      },
+      {
+        id: 4,
+        name: "Beef Shawarma",
+        category: "shawarma",
+        price: 5000,
+        image: "beef shawarma.jpg",
+        desc: "Tender grilled beef strips rolled in warm flatbread with rich creamy dressing."
+      },
+      {
+        id: 5,
+        name: "Meat Pie",
+        category: "snacks",
+        price: 1200,
+        image: "meat pie.jpg",
+        desc: "Golden baked flaky pastry filled with seasoned minced beef and potatoes."
+      },
+      {
+        id: 6,
+        name: "Chicken Pie",
+        category: "snacks",
+        price: 1200,
+        image: "chicken pie.jpg",
+        desc: "Freshly baked buttery crust stuffed with rich, flavorful chicken filling."
+      },
+      {
+        id: 7,
+        name: "Bottled Water",
+        category: "water",
+        price: 500,
+        image: "bottle water.jpeg",
+        desc: "Chilled, pure bottled table water to refresh your meal."
+      }
+    ];
+
+    // 2. DELIVERY ZONES DATA
+    const deliveryZones = {
+      zone1: {
+        name: "Zone 1",
+        price: 500,
+        places: ["Omenazu", "Umungasi", "Umule", "Brass", "Faulks Road", "Osusu"]
+      },
+      zone2: {
+        name: "Zone 2",
+        price: 700,
+        places: ["Aba-Owerri Road", "MCC", "Abayi", "Umuimo", "Factory Road"]
+      },
+      zone3: {
+        name: "Zone 3",
+        price: 1000,
+        places: ["Cemetery Road", "Okigwe Road"]
+      },
+      zone4: {
+        name: "Zone 4",
+        price: 1200,
+        places: ["Asa Road", "Azikiwe", "Ogbor Hill", "Umuola"]
+      }
+    };
+
+    // STATE
+    let cart = JSON.parse(localStorage.getItem("dovelle_cart") || "[]");
+    let currentUser = localStorage.getItem("dovelle_current_user") || null;
+    let activeCategory = "all";
+    let authMode = "register";
+
+    // INITIALIZE
+    window.onload = function () {
+      checkLiveWindow();
+      setInterval(checkLiveWindow, 60000);
+      renderMenu();
+      updateUserUI();
+      restoreSavedCustomerInfo();
+      renderCart();
+    };
+
+    // LIVE ORDERING WINDOW CHECKER
+    function checkLiveWindow() {
+      const now = new Date();
+      const mins = now.getHours() * 60 + now.getMinutes();
+      const dot = document.getElementById("statusDot");
+      const text = document.getElementById("statusText");
+
+      // Lunch orders: 9:00 (540) - 11:00 (660)
+      // Dinner orders: 15:30 (930) - 17:00 (1020)
+      if (mins >= 540 && mins <= 660) {
+        dot.classList.remove("closed");
+        text.textContent = "Lunch Ordering OPEN (Closes 11:00 AM)";
+      } else if (mins >= 930 && mins <= 1020) {
+        dot.classList.remove("closed");
+        text.textContent = "Dinner Ordering OPEN (Closes 5:00 PM)";
+      } else if (mins < 540) {
+        dot.classList.add("closed");
+        text.textContent = "Next Order Window: 9:00 AM (Lunch)";
+      } else if (mins > 660 && mins < 930) {
+        dot.classList.add("closed");
+        text.textContent = "Next Order Window: 3:30 PM (Dinner)";
+      } else {
+        dot.classList.add("closed");
+        text.textContent = "Orders Reopen Tomorrow at 9:00 AM";
+      }
+    }
+
+    function toggleMobileNav() {
+      document.getElementById("mobileNav").classList.toggle("open");
+    }
+
+    // FILTER & RENDER MENU
+    function filterMenu(category, btnEl) {
+      activeCategory = category;
+      document.querySelectorAll(".filter-btn").forEach((b) => b.classList.remove("active"));
+      if (btnEl) btnEl.classList.add("active");
+      renderMenu();
+    }
+
+    function renderMenu() {
+      const grid = document.getElementById("menuGrid");
+      const filtered =
+        activeCategory === "all"
+          ? menuItems
+          : menuItems.filter((item) => item.category === activeCategory);
+
+      grid.innerHTML = filtered
+        .map((item) => {
+          const inCart = cart.find((c) => c.id === item.id);
+          const actionHTML = inCart
+            ? `<div class="card-qty-bar">
+                <button onclick="changeQty(${item.id}, -1)">−</button>
+                <span>${inCart.qty} in Bag</span>
+                <button onclick="changeQty(${item.id}, 1)">+</button>
+               </div>`
+            : `<button class="btn btn-orange" onclick="addToCart(${item.id})">+ Add to Order Bag</button>`;
+
+          return `
+            <div class="food-card">
+              <div class="food-img-wrap">
+                <span class="category-pill">${item.category}</span>
+                <img src="${item.image}" alt="${item.name}" loading="lazy"
+                     onerror="this.src='https://placehold.co/600x400/18181b/ff5e00?text=${encodeURIComponent(item.name)}'" />
+                <span class="price-tag">₦${item.price.toLocaleString()}</span>
+              </div>
+              <div class="food-body">
+                <div>
+                  <h3>${item.name}</h3>
+                  <p>${item.desc}</p>
+                </div>
+                ${actionHTML}
+              </div>
+            </div>
+          `;
+        })
+        .join("");
+    }
+
+    // OPTIONAL ACCOUNT FUNCTIONS
+    function updateUserUI() {
+      const area = document.getElementById("userStatusArea");
+      const mobileArea = document.getElementById("mobileUserArea");
+
+      if (currentUser) {
+        const html = `
+          <div style="display:flex; align-items:center; gap:8px;">
+            <span style="font-weight:800; font-size:0.88rem; color:var(--black);">👤 ${currentUser}</span>
+            <button class="btn btn-black" style="padding:7px 12px; font-size:0.8rem;" onclick="logoutUser()">Logout</button>
+          </div>
+        `;
+        area.innerHTML = html;
+        mobileArea.innerHTML = html;
+      } else {
+        const html = `<button class="btn btn-outline" style="padding:8px 14px; font-size:0.85rem;" onclick="openAuthModal('register')">Account</button>`;
+        area.innerHTML = html;
+        mobileArea.innerHTML = html;
+      }
+    }
+
+    function openAuthModal(mode = "register") {
+      switchAuthTab(mode);
+      document.getElementById("authMsg").textContent = "";
+      document.getElementById("authModal").classList.add("active");
+    }
+
+    function closeAuthModal() {
+      document.getElementById("authModal").classList.remove("active");
+    }
+
+    function switchAuthTab(mode) {
+      authMode = mode;
+      document.getElementById("tabRegister").classList.toggle("active", mode === "register");
+      document.getElementById("tabLogin").classList.toggle("active", mode === "login");
+      document.getElementById("authSubmitBtn").textContent =
+        mode === "register" ? "Create Account" : "Login";
+      document.getElementById("authMsg").textContent = "";
+    }
+
+    function handleAuthSubmit(e) {
+      e.preventDefault();
+      const username = document.getElementById("authUsername").value.trim();
+      const password = document.getElementById("authPassword").value.trim();
+      const msgEl = document.getElementById("authMsg");
+
+      const users = JSON.parse(localStorage.getItem("dovelle_users") || "{}");
+
+      if (authMode === "register") {
+        if (users[username.toLowerCase()]) {
+          msgEl.textContent = "Username already exists. Please login or choose another.";
+          return;
+        }
+        users[username.toLowerCase()] = { username, password };
+        localStorage.setItem("dovelle_users", JSON.stringify(users));
+        currentUser = username;
+        localStorage.setItem("dovelle_current_user", currentUser);
+        closeAuthModal();
+        updateUserUI();
+        showToast(`Welcome to DOVELLE, ${currentUser}!`);
+      } else {
+        const record = users[username.toLowerCase()];
+        if (!record || record.password !== password) {
+          msgEl.textContent = "Invalid username or password.";
+          return;
+        }
+        currentUser = record.username;
+        localStorage.setItem("dovelle_current_user", currentUser);
+        closeAuthModal();
+        updateUserUI();
+        showToast(`Welcome back, ${currentUser}!`);
+      }
+      document.getElementById("authForm").reset();
+    }
+
+    function logoutUser() {
+      currentUser = null;
+      localStorage.removeItem("dovelle_current_user");
+      updateUserUI();
+      showToast("You have logged out.");
+    }
+
+    // CART FUNCTIONS (NO FORCED LOGIN)
+    function saveCart() {
+      localStorage.setItem("dovelle_cart", JSON.stringify(cart));
+    }
+
+    function addToCart(itemId) {
+      const product = menuItems.find((m) => m.id === itemId);
+      const existing = cart.find((c) => c.id === itemId);
+
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push({ ...product, qty: 1 });
+      }
+
+      saveCart();
+      renderCart();
+      renderMenu();
+      showToast(`Added "${product.name}" to your Order Bag!`);
+    }
+
+    function changeQty(itemId, delta) {
+      const idx = cart.findIndex((c) => c.id === itemId);
+      if (idx === -1) return;
+
+      cart[idx].qty += delta;
+      if (cart[idx].qty <= 0) {
+        cart.splice(idx, 1);
+      }
+      saveCart();
+      renderCart();
+      renderMenu();
+    }
+
+    function renderCart() {
+      const container = document.getElementById("cartItemsContainer");
+      const badge = document.getElementById("bagCount");
+      const floatingBar = document.getElementById("floatingBagBar");
+      const totalQty = cart.reduce((sum, item) => sum + item.qty, 0);
+      const foodTotal = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+
+      badge.textContent = totalQty;
+
+      if (totalQty > 0) {
+        floatingBar.classList.add("visible");
+        document.getElementById("floatingCountText").textContent = `${totalQty} Item${totalQty > 1 ? "s" : ""} in Bag`;
+        document.getElementById("floatingTotalText").textContent = `₦${foodTotal.toLocaleString()}`;
+      } else {
+        floatingBar.classList.remove("visible");
+      }
+
+      if (cart.length === 0) {
+        container.innerHTML = `<p style="text-align:center; color:#666; padding:20px 0; font-weight:600;">Your Order Bag is empty. Add food from the menu to start!</p>`;
+      } else {
+        container.innerHTML = cart
+          .map(
+            (item) => `
+            <div class="cart-item">
+              <div class="cart-item-info">
+                <h4>${item.name}</h4>
+                <p>₦${item.price.toLocaleString()} × ${item.qty} = ₦${(item.price * item.qty).toLocaleString()}</p>
+              </div>
+              <div class="qty-controls">
+                <button class="qty-btn" onclick="changeQty(${item.id}, -1)">-</button>
+                <span style="font-weight:800;">${item.qty}</span>
+                <button class="qty-btn" onclick="changeQty(${item.id}, 1)">+</button>
+              </div>
+            </div>
+          `
+          )
+          .join("");
+      }
+
+      updateTotals();
+    }
+
+    // ZONE SELECTION & CALCULATION
+    function handleZoneChange() {
+      const zoneKey = document.getElementById("zoneSelect").value;
+      const previewBox = document.getElementById("zonePreviewBox");
+      const feeDisplay = document.getElementById("zoneFeeDisplay");
+      const placesDisplay = document.getElementById("zonePlacesDisplay");
+      const areaGroup = document.getElementById("areaSelectGroup");
+      const areaSelect = document.getElementById("areaSelect");
+
+      if (!zoneKey || !deliveryZones[zoneKey]) {
+        previewBox.classList.remove("visible");
+        areaGroup.style.display = "none";
+        areaSelect.innerHTML = `<option value="">-- Choose Area --</option>`;
+        updateTotals();
+        return;
+      }
+
+      const zone = deliveryZones[zoneKey];
+      previewBox.classList.add("visible");
+      feeDisplay.textContent = `${zone.name} Delivery Fee: ₦${zone.price.toLocaleString()}`;
+      placesDisplay.textContent = `Places in ${zone.name}: ${zone.places.join(", ")}`;
+
+      areaGroup.style.display = "block";
+      areaSelect.innerHTML =
+        `<option value="">-- Choose Your Area in ${zone.name} --</option>` +
+        zone.places.map((place) => `<option value="${place}">${place}</option>`).join("");
+
+      updateTotals();
+    }
+
+    function updateTotals() {
+      const foodTotal = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+      const zoneKey = document.getElementById("zoneSelect").value;
+      const deliveryFee = zoneKey && deliveryZones[zoneKey] ? deliveryZones[zoneKey].price : 0;
+      const grandTotal = foodTotal + deliveryFee;
+
+      document.getElementById("foodSubtotal").textContent = `₦${foodTotal.toLocaleString()}`;
+      document.getElementById("deliveryFeeText").textContent = `₦${deliveryFee.toLocaleString()}`;
+      document.getElementById("grandTotal").textContent = `₦${grandTotal.toLocaleString()}`;
+    }
+
+    function restoreSavedCustomerInfo() {
+      const saved = JSON.parse(localStorage.getItem("dovelle_customer_info") || "null");
+      if (saved) {
+        if (saved.fullName) document.getElementById("custName").value = saved.fullName;
+        if (saved.phone) document.getElementById("custPhone").value = saved.phone;
+        if (saved.fullAddress) document.getElementById("custAddress").value = saved.fullAddress;
+      }
+    }
+
+    // WHATSAPP CHECKOUT
+    function placeOrderOnWhatsApp() {
+      if (cart.length === 0) {
+        showToast("Please add at least one food item to your Order Bag.");
+        return;
+      }
+
+      const fullName = document.getElementById("custName").value.trim();
+      const phone = document.getElementById("custPhone").value.trim();
+      const zoneKey = document.getElementById("zoneSelect").value;
+      const selectedArea = document.getElementById("areaSelect").value;
+      const fullAddress = document.getElementById("custAddress").value.trim();
+
+      if (!fullName) return showToast("Please enter your Full Name.");
+      if (!phone) return showToast("Please enter your Phone Number.");
+      if (!zoneKey) return showToast("Please select your Delivery Zone.");
+      if (!selectedArea) return showToast("Please choose your specific area in that zone.");
+      if (!fullAddress) return showToast("Please enter your full street address.");
+
+      localStorage.setItem(
+        "dovelle_customer_info",
+        JSON.stringify({ fullName, phone, fullAddress })
+      );
+
+      const zone = deliveryZones[zoneKey];
+      const foodTotal = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+      const grandTotal = foodTotal + zone.price;
+
+      const itemsList = cart
+        .map(
+          (item, index) =>
+            `${index + 1}. ${item.name} (x${item.qty}) - ₦${(item.price * item.qty).toLocaleString()}`
+        )
+        .join("\n");
+
+      const accountLine = currentUser ? `*Account Username:* ${currentUser}\n` : "";
+
+      const message =
+        `*NEW FOOD ORDER - DOVELLE*\n` +
+        `_Order. Pay. We Deliver_\n\n` +
+        accountLine +
+        `*Customer Full Name:* ${fullName}\n` +
+        `*Phone Number:* ${phone}\n\n` +
+        `*ORDER ITEMS:*\n${itemsList}\n\n` +
+        `*DELIVERY DETAILS (ABA, ABIA STATE):*\n` +
+        `*Selected Zone:* ${zone.name} (₦${zone.price.toLocaleString()})\n` +
+        `*Selected Area:* ${selectedArea}\n` +
+        `*Full Address:* ${fullAddress}\n\n` +
+        `*Food Subtotal:* ₦${foodTotal.toLocaleString()}\n` +
+        `*Delivery Fee:* ₦${zone.price.toLocaleString()}\n` +
+        `*TOTAL AMOUNT TO PAY:* ₦${grandTotal.toLocaleString()}\n\n` +
+        `I am ready to make payment before delivery. Please confirm my order.`;
+
+      const whatsappNumber = "2349031385720";
+      const whatsappURL = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+
+      window.open(whatsappURL, "_blank");
+    }
+
+    function openBag() {
+      document.getElementById("bagDrawer").classList.add("active");
+    }
+
+    function closeBag() {
+      document.getElementById("bagDrawer").classList.remove("active");
+    }
+
+    function showToast(text) {
+      const toast = document.getElementById("toast");
+      toast.textContent = text;
+      toast.classList.add("show");
+      setTimeout(() => {
+        toast.classList.remove("show");
+      }, 3000);
+    }
+  </script>
+</body>
+</html>
